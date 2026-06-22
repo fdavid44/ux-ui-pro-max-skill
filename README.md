@@ -605,3 +605,11 @@ python3 .claude/skills/ui-ux-pro-max/scripts/search.py "SaaS" --domain style --m
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Compatible Agents
+
+This skill works with:
+
+- [Claude Code](https://claude.ai/code) - Anthropic's official CLI
+- [AdaL](https://sylph.ai/adal) - Self-evolving AI coding agent with MCP support
+
