@@ -36,4 +36,8 @@ jobs:
     - name: Test with pytest
       run: |
         conda install pytest
-        pytest
+        if find . -type f \( -name "test_*.py" -o -name "*_test.py" \) | grep -q .; then
+          pytest
+        else
+          echo "No Python tests found, skipping"
+        fi
